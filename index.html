@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>QLink — تنزيل التطبيق</title><link rel="icon" href="logo.png">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:#e7e9ea;overflow-x:hidden;
@@ -20,7 +20,7 @@ h1{font-size:56px;margin:20px 0 8px}.sub{color:#b7c3cb;font-size:19px;line-heigh
 .m3{bottom:-6px;inset-inline-start:10%;font-size:48px;animation:bob 4.2s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-16px) rotate(4deg)}}
 .bubble{position:absolute;background:#1d9bf0;color:#fff;border-radius:16px;padding:6px 14px;font-size:15px;font-weight:700;animation:pop 3s ease-in-out infinite}
-.b1{top:64px;inset-inline-start:16%}.b2{top:180px;inset-inline-end:15%;animation-delay:1.2s;background:#fff;color:#000}
+.b1{top:118px;inset-inline-start:2%}.b2{top:238px;inset-inline-end:2%;animation-delay:1.2s;background:#fff;color:#000}
 @keyframes pop{0%,100%{transform:scale(.92);opacity:.75}50%{transform:scale(1.06);opacity:1}}
 .flash{position:absolute;top:44px;inset-inline-start:11%;font-size:30px;animation:flash 3s infinite}
 @keyframes flash{0%,82%,100%{opacity:0;transform:scale(.6)}88%{opacity:1;transform:scale(1.5)}}
@@ -28,7 +28,7 @@ h1{font-size:56px;margin:20px 0 8px}.sub{color:#b7c3cb;font-size:19px;line-heigh
 .card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:26px;backdrop-filter:blur(8px);transition:.25s;animation:rise .8s ease both}
 .card:hover{transform:translateY(-5px);border-color:#1d9bf0}
 .card h3{margin:0 0 10px;font-size:20px}.card p{color:#a8b3ba;line-height:1.9;margin:0}
-.ic{font-size:34px;margin-bottom:12px}
+.dot{width:12px;height:12px;border-radius:50%;background:#1d9bf0;margin-bottom:14px}
 @keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
 section{margin:46px 0}h2{font-size:31px}
 .steps{display:grid;gap:12px}.step{display:flex;gap:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:19px;line-height:1.9;color:#cfd9de}
@@ -40,12 +40,12 @@ footer{border-top:1px solid rgba(255,255,255,.1);padding:28px 0 44px;color:#8b98
 .stars{position:fixed;inset:0;z-index:1;pointer-events:none;background-image:radial-gradient(2px 2px at 20% 30%,#fff8,transparent),radial-gradient(1.5px 1.5px at 70% 15%,#fff7,transparent),radial-gradient(2px 2px at 85% 55%,#fff6,transparent),radial-gradient(1.5px 1.5px at 35% 75%,#fff6,transparent),radial-gradient(2px 2px at 55% 45%,#fff5,transparent)}
 @media(max-width:640px){h1{font-size:42px}.monkey{font-size:46px}.m3{display:none}.bubble{font-size:13px}}
 </style></head><body><div class="stars"></div><div class="wrap">
-<header><div class="brand"><img src="logo.png" alt="QLink">QLink</div><button class="lang" onclick="toggleLang()" id="langBtn">English</button></header>
+<header><div class="brand"><img src="logo.png" alt="QLink">QLink</div><button class="lang" onclick="toggleLang()" id="langBtn">العربية</button></header>
 
 <div class="hero">
-<div class="monkey m1">🐒📸</div><div class="flash">✨</div><div class="bubble b1" data-ar="ابتسم!" data-en="Say cheese!">ابتسم!</div>
-<div class="monkey m2">🐵💬</div><div class="bubble b2" data-ar="أهلاً!" data-en="Hello!">أهلاً!</div>
-<div class="monkey m3">🙈</div>
+<div class="monkey m1"><svg viewBox="0 0 120 120" width="92" height="92"><circle cx="22" cy="48" r="16" fill="#8a5a3b"/><circle cx="98" cy="48" r="16" fill="#8a5a3b"/><circle cx="22" cy="48" r="8" fill="#e8c39e"/><circle cx="98" cy="48" r="8" fill="#e8c39e"/><circle cx="60" cy="58" r="42" fill="#a06a42"/><ellipse cx="60" cy="70" rx="30" ry="26" fill="#f0d2ae"/><circle cx="46" cy="54" r="5" fill="#222"/><circle cx="74" cy="54" r="5" fill="#222"/><ellipse cx="60" cy="74" rx="10" ry="6" fill="#d9a878"/><path d="M48 86 Q60 95 72 86" stroke="#7a4a28" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="78" y="82" width="36" height="26" rx="6" fill="#1d9bf0"/><circle cx="96" cy="95" r="8" fill="#fff"/><circle cx="96" cy="95" r="4" fill="#0b3d5c"/></svg></div><div class="flash">✨</div><div class="bubble b1" data-ar="ابتسم!" data-en="Say cheese!">ابتسم!</div>
+<div class="monkey m2"><svg viewBox="0 0 120 120" width="92" height="92"><circle cx="22" cy="48" r="16" fill="#8a5a3b"/><circle cx="98" cy="48" r="16" fill="#8a5a3b"/><circle cx="22" cy="48" r="8" fill="#e8c39e"/><circle cx="98" cy="48" r="8" fill="#e8c39e"/><circle cx="60" cy="58" r="42" fill="#a06a42"/><ellipse cx="60" cy="70" rx="30" ry="26" fill="#f0d2ae"/><circle cx="46" cy="54" r="5" fill="#222"/><circle cx="74" cy="54" r="5" fill="#222"/><ellipse cx="60" cy="74" rx="10" ry="6" fill="#d9a878"/><path d="M48 86 Q60 95 72 86" stroke="#7a4a28" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="84" y="76" width="22" height="38" rx="5" fill="#111" stroke="#1d9bf0" stroke-width="3"/><circle cx="95" cy="108" r="2.5" fill="#1d9bf0"/></svg></div><div class="bubble b2" data-ar="أهلاً!" data-en="Hello!">أهلاً!</div>
+<div class="monkey m3"><svg viewBox="0 0 120 120" width="92" height="92"><circle cx="22" cy="48" r="16" fill="#8a5a3b"/><circle cx="98" cy="48" r="16" fill="#8a5a3b"/><circle cx="22" cy="48" r="8" fill="#e8c39e"/><circle cx="98" cy="48" r="8" fill="#e8c39e"/><circle cx="60" cy="58" r="42" fill="#a06a42"/><ellipse cx="60" cy="70" rx="30" ry="26" fill="#f0d2ae"/><circle cx="46" cy="54" r="5" fill="#222"/><circle cx="74" cy="54" r="5" fill="#222"/><ellipse cx="60" cy="74" rx="10" ry="6" fill="#d9a878"/><path d="M48 86 Q60 95 72 86" stroke="#7a4a28" stroke-width="4" fill="none" stroke-linecap="round"/></svg></div>
 <img class="logo" src="logo.png" alt="QLink">
 <h1>QLink</h1>
 <p class="sub" data-ar="تطبيق تواصل اجتماعي يجمعك بأهلك وأصدقائك: منشورات وقصص وريلز ورسائل ومكالمات صوت وفيديو." data-en="A social app that brings you together with family and friends: posts, stories, reels, messages, and voice & video calls.">تطبيق تواصل اجتماعي يجمعك بأهلك وأصدقائك: منشورات وقصص وريلز ورسائل ومكالمات صوت وفيديو.</p>
@@ -54,12 +54,12 @@ footer{border-top:1px solid rgba(255,255,255,.1);padding:28px 0 44px;color:#8b98
 </div>
 
 <div class="grid">
-<div class="card"><div class="ic">💬</div><h3 data-ar="رسائل خاصة وآمنة" data-en="Private, safe messages">رسائل خاصة وآمنة</h3><p data-ar="تحدث مع أصدقائك بصور وصوتيات وملفات، بخصوصية تامة." data-en="Chat with friends using photos, voice notes and files, in full privacy.">تحدث مع أصدقائك بصور وصوتيات وملفات، بخصوصية تامة.</p></div>
-<div class="card"><div class="ic">📹</div><h3 data-ar="مكالمات صوت وفيديو" data-en="Voice & video calls">مكالمات صوت وفيديو</h3><p data-ar="اتصل بأهلك وأصدقائك صوتاً وصورة بجودة جميلة وفلاتر لطيفة." data-en="Call family and friends in voice and video, with beautiful quality and fun filters.">اتصل بأهلك وأصدقائك صوتاً وصورة بجودة جميلة وفلاتر لطيفة.</p></div>
-<div class="card"><div class="ic">🎬</div><h3 data-ar="منشورات وقصص وريلز" data-en="Posts, stories & reels">منشورات وقصص وريلز</h3><p data-ar="شارك يومك مع أصدقائك، وشاهد ريلز الجميع، مع ترجمة فورية." data-en="Share your day with friends, watch everyone's reels, with instant translation.">شارك يومك مع أصدقائك، وشاهد ريلز الجميع، مع ترجمة فورية.</p></div>
-<div class="card"><div class="ic">📺</div><h3 data-ar="تلفاز وأفلام وألعاب" data-en="TV, movies & games">تلفاز وأفلام وألعاب</h3><p data-ar="قنوات عربية وأفلام وألعاب مع الأصدقاء، كلها داخل التطبيق." data-en="Arabic channels, movies and games with friends, all inside the app.">قنوات عربية وأفلام وألعاب مع الأصدقاء، كلها داخل التطبيق.</p></div>
-<div class="card"><div class="ic">🌍</div><h3 data-ar="ثلاث لغات" data-en="Three languages">ثلاث لغات</h3><p data-ar="العربية والإنجليزية والكردية، بتصميم مريح للعين." data-en="Arabic, English and Kurdish, in an eye-friendly design.">العربية والإنجليزية والكردية، بتصميم مريح للعين.</p></div>
-<div class="card"><div class="ic">🔒</div><h3 data-ar="خصوصيتك بيدك" data-en="Your privacy, your choice">خصوصيتك بيدك</h3><p data-ar="تحكّم بمن يرى منشوراتك ومتابعيك، مع حظر وإبلاغ ودعم فني." data-en="Control who sees your posts and followers, with blocking, reporting and support.">تحكّم بمن يرى منشوراتك ومتابعيك، مع حظر وإبلاغ ودعم فني.</p></div>
+<div class="card"><div class="dot"></div><h3 data-ar="رسائل خاصة وآمنة" data-en="Private, safe messages">رسائل خاصة وآمنة</h3><p data-ar="تحدث مع أصدقائك بصور وصوتيات وملفات، بخصوصية تامة." data-en="Chat with friends using photos, voice notes and files, in full privacy.">تحدث مع أصدقائك بصور وصوتيات وملفات، بخصوصية تامة.</p></div>
+<div class="card"><div class="dot"></div><h3 data-ar="مكالمات صوت وفيديو" data-en="Voice & video calls">مكالمات صوت وفيديو</h3><p data-ar="اتصل بأهلك وأصدقائك صوتاً وصورة بجودة جميلة وفلاتر لطيفة." data-en="Call family and friends in voice and video, with beautiful quality and fun filters.">اتصل بأهلك وأصدقائك صوتاً وصورة بجودة جميلة وفلاتر لطيفة.</p></div>
+<div class="card"><div class="dot"></div><h3 data-ar="منشورات وقصص وريلز" data-en="Posts, stories & reels">منشورات وقصص وريلز</h3><p data-ar="شارك يومك مع أصدقائك، وشاهد ريلز الجميع، مع ترجمة فورية." data-en="Share your day with friends, watch everyone's reels, with instant translation.">شارك يومك مع أصدقائك، وشاهد ريلز الجميع، مع ترجمة فورية.</p></div>
+<div class="card"><div class="dot"></div><h3 data-ar="تلفاز وأفلام وألعاب" data-en="TV, movies & games">تلفاز وأفلام وألعاب</h3><p data-ar="قنوات عربية وأفلام وألعاب مع الأصدقاء، كلها داخل التطبيق." data-en="Arabic channels, movies and games with friends, all inside the app.">قنوات عربية وأفلام وألعاب مع الأصدقاء، كلها داخل التطبيق.</p></div>
+<div class="card"><div class="dot"></div><h3 data-ar="ثلاث لغات" data-en="Three languages">ثلاث لغات</h3><p data-ar="العربية والإنجليزية والكردية، بتصميم مريح للعين." data-en="Arabic, English and Kurdish, in an eye-friendly design.">العربية والإنجليزية والكردية، بتصميم مريح للعين.</p></div>
+<div class="card"><div class="dot"></div><h3 data-ar="خصوصيتك بيدك" data-en="Your privacy, your choice">خصوصيتك بيدك</h3><p data-ar="تحكّم بمن يرى منشوراتك ومتابعيك، مع حظر وإبلاغ ودعم فني." data-en="Control who sees your posts and followers, with blocking, reporting and support.">تحكّم بمن يرى منشوراتك ومتابعيك، مع حظر وإبلاغ ودعم فني.</p></div>
 </div>
 
 <section><h2 data-ar="طريقة التثبيت" data-en="How to install">طريقة التثبيت</h2><div class="steps">
@@ -82,9 +82,10 @@ footer{border-top:1px solid rgba(255,255,255,.1);padding:28px 0 44px;color:#8b98
 <footer><span data-ar="طوّره مصعب" data-en="Developed by Mosab">طوّره مصعب</span> · QLink<br><span data-ar="الإصدار 1.49.0" data-en="Version 1.49.0">الإصدار 1.49.0</span></footer>
 </div>
 <script>
-let lang='ar';
-function toggleLang(){lang=lang==='ar'?'en':'ar';
+let lang='en';applyLang();
+function applyLang(){
 document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
 document.getElementById('langBtn').textContent=lang==='ar'?'English':'العربية';
 document.querySelectorAll('[data-ar]').forEach(e=>e.textContent=e.dataset[lang]);}
+function toggleLang(){lang=lang==='ar'?'en':'ar';applyLang();}
 </script></body></html>
