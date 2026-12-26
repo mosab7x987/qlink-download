@@ -1,71 +1,90 @@
 <!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>QLink — تنزيل التطبيق</title><meta name="description" content="QLink تطبيق تواصل اجتماعي: منشورات وقصص وريلز، رسائل مشفّرة، مكالمات صوت وفيديو.">
-<link rel="icon" href="logo.png">
+<title>QLink — تنزيل التطبيق</title><link rel="icon" href="logo.png">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:#000;color:#e7e9ea}
-.wrap{max-width:980px;margin:auto;padding:0 20px}
-header{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid #2f3336}
-.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:22px}.brand img{width:44px;height:44px;border-radius:12px}
-.hero{text-align:center;padding:64px 0 40px}
-.hero img{width:150px;height:150px;border-radius:36px;box-shadow:0 20px 60px rgba(29,155,240,.25)}
-h1{font-size:52px;margin:22px 0 8px;letter-spacing:.5px}
-.sub{color:#a8b3ba;font-size:19px;line-height:1.9;max-width:640px;margin:auto}
-.btn{display:inline-block;background:#1d9bf0;color:#fff;text-decoration:none;font-size:21px;font-weight:800;padding:17px 52px;border-radius:999px;margin:28px 0 10px;transition:.2s}
-.btn:hover{background:#1a8cd8;transform:translateY(-2px)}
-.meta{color:#71767b;font-size:15px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:44px 0}
-.card{background:#0a0a0a;border:1px solid #2f3336;border-radius:20px;padding:24px}
-.card h3{margin:0 0 10px;font-size:19px}.card p{color:#a8b3ba;line-height:1.9;margin:0}
-.dot{width:12px;height:12px;border-radius:50%;background:#1d9bf0;margin-bottom:14px}
-section{margin:44px 0}h2{font-size:30px;margin:0 0 18px}
-.steps{counter-reset:s;display:grid;gap:12px}
-.step{display:flex;gap:16px;background:#0a0a0a;border:1px solid #2f3336;border-radius:16px;padding:18px;line-height:1.9;color:#cfd9de}
-.step b{color:#fff}.num{flex:0 0 36px;height:36px;border-radius:50%;background:#1d9bf0;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
-.note{background:#07131c;border:1px solid #123a52;border-radius:20px;padding:24px;line-height:2;color:#cfd9de}
-details{background:#0a0a0a;border:1px solid #2f3336;border-radius:16px;padding:18px;margin-bottom:12px}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:#e7e9ea;overflow-x:hidden;
+background:radial-gradient(1000px 600px at 85% -10%,rgba(29,155,240,.35),transparent 60%),radial-gradient(800px 500px at 0% 30%,rgba(120,86,255,.18),transparent 60%),linear-gradient(180deg,#02070d,#000 55%)}
+.wrap{max-width:1020px;margin:auto;padding:0 20px;position:relative;z-index:2}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:22px}.brand img{width:46px;height:46px;border-radius:13px}
+.lang{background:#111;border:1px solid #2f3336;color:#fff;border-radius:999px;padding:9px 20px;font-weight:700;cursor:pointer}
+.hero{text-align:center;padding:56px 0 36px;position:relative}
+.logo{width:160px;height:160px;border-radius:38px;box-shadow:0 24px 70px rgba(29,155,240,.4);animation:float 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-14px) rotate(1deg)}}
+h1{font-size:56px;margin:20px 0 8px}.sub{color:#b7c3cb;font-size:19px;line-height:1.9;max-width:660px;margin:auto}
+.btn{display:inline-block;background:linear-gradient(135deg,#1d9bf0,#0f7fd6);color:#fff;text-decoration:none;font-size:21px;font-weight:800;padding:17px 54px;border-radius:999px;margin:28px 0 10px;box-shadow:0 12px 36px rgba(29,155,240,.45);transition:.2s}
+.btn:hover{transform:translateY(-3px) scale(1.02)}
+.meta{color:#8b98a5;line-height:1.9}
+.monkey{position:absolute;font-size:64px;filter:drop-shadow(0 10px 18px rgba(0,0,0,.5));z-index:3}
+.m1{top:6px;inset-inline-start:4%;animation:bob 3s ease-in-out infinite}
+.m2{top:120px;inset-inline-end:3%;animation:bob 3.6s ease-in-out infinite reverse}
+.m3{bottom:-6px;inset-inline-start:10%;font-size:48px;animation:bob 4.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-16px) rotate(4deg)}}
+.bubble{position:absolute;background:#1d9bf0;color:#fff;border-radius:16px;padding:6px 14px;font-size:15px;font-weight:700;animation:pop 3s ease-in-out infinite}
+.b1{top:64px;inset-inline-start:16%}.b2{top:180px;inset-inline-end:15%;animation-delay:1.2s;background:#fff;color:#000}
+@keyframes pop{0%,100%{transform:scale(.92);opacity:.75}50%{transform:scale(1.06);opacity:1}}
+.flash{position:absolute;top:44px;inset-inline-start:11%;font-size:30px;animation:flash 3s infinite}
+@keyframes flash{0%,82%,100%{opacity:0;transform:scale(.6)}88%{opacity:1;transform:scale(1.5)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:46px 0}
+.card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:26px;backdrop-filter:blur(8px);transition:.25s;animation:rise .8s ease both}
+.card:hover{transform:translateY(-5px);border-color:#1d9bf0}
+.card h3{margin:0 0 10px;font-size:20px}.card p{color:#a8b3ba;line-height:1.9;margin:0}
+.ic{font-size:34px;margin-bottom:12px}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+section{margin:46px 0}h2{font-size:31px}
+.steps{display:grid;gap:12px}.step{display:flex;gap:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:19px;line-height:1.9;color:#cfd9de}
+.num{flex:0 0 38px;height:38px;border-radius:50%;background:#1d9bf0;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+.note{background:rgba(29,155,240,.09);border:1px solid rgba(29,155,240,.35);border-radius:22px;padding:26px;line-height:2;color:#dbe7ef}
+details{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:18px;margin-bottom:12px}
 summary{cursor:pointer;font-weight:700;font-size:17px}details p{color:#a8b3ba;line-height:1.9}
-footer{border-top:1px solid #2f3336;padding:26px 0 40px;color:#71767b;text-align:center;line-height:2}
-@media(max-width:600px){h1{font-size:40px}.hero{padding-top:40px}}
+footer{border-top:1px solid rgba(255,255,255,.1);padding:28px 0 44px;color:#8b98a5;text-align:center;line-height:2}
+.stars{position:fixed;inset:0;z-index:1;pointer-events:none;background-image:radial-gradient(2px 2px at 20% 30%,#fff8,transparent),radial-gradient(1.5px 1.5px at 70% 15%,#fff7,transparent),radial-gradient(2px 2px at 85% 55%,#fff6,transparent),radial-gradient(1.5px 1.5px at 35% 75%,#fff6,transparent),radial-gradient(2px 2px at 55% 45%,#fff5,transparent)}
+@media(max-width:640px){h1{font-size:42px}.monkey{font-size:46px}.m3{display:none}.bubble{font-size:13px}}
+</style></head><body><div class="stars"></div><div class="wrap">
+<header><div class="brand"><img src="logo.png" alt="QLink">QLink</div><button class="lang" onclick="toggleLang()" id="langBtn">English</button></header>
 
-.hero img{animation:float 4s ease-in-out infinite}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-.card,.step,details{animation:rise .8s ease both}
-.grid .card:nth-child(2){animation-delay:.08s}.grid .card:nth-child(3){animation-delay:.16s}.grid .card:nth-child(4){animation-delay:.24s}.grid .card:nth-child(5){animation-delay:.32s}.grid .card:nth-child(6){animation-delay:.4s}
-@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-body{background:radial-gradient(900px 500px at 50% -10%,rgba(29,155,240,.22),transparent 60%),#000}
-.btn{box-shadow:0 10px 34px rgba(29,155,240,.35)}
-.card{transition:.25s}.card:hover{transform:translateY(-4px);border-color:#1d9bf0}
-</style></head><body><div class="wrap">
-<header><div class="brand"><img src="logo.png" alt="QLink">QLink</div><a class="btn" style="margin:0;padding:10px 26px;font-size:16px" href="https://xehsruxweidqbfecnwlr.supabase.co/storage/v1/object/public/downloads/QLink-lite.apk">تنزيل</a></header>
-<div class="hero"><img src="logo.png" alt="شعار QLink"><h1>QLink</h1>
-<p class="sub">تطبيق تواصل اجتماعي يجمعك بأهلك وأصدقائك: منشورات وقصص وريلز ورسائل ومكالمات صوت وفيديو.</p>
-<a class="btn" href="https://xehsruxweidqbfecnwlr.supabase.co/storage/v1/object/public/downloads/QLink-lite.apk">تنزيل التطبيق للأندرويد</a>
-<div class="meta">الإصدار 1.49.0 · حوالي 49 ميغابايت · مجاني وبلا إعلانات<br>المطوّر: مصعب</div></div>
-
-<div class="grid">
-<div class="card"><div class="dot"></div><h3>رسائل خاصة وآمنة</h3><p>تحدث مع أصدقائك بصور وصوتيات وملفات، بخصوصية تامة.</p></div>
-<div class="card"><div class="dot"></div><h3>مكالمات صوت وفيديو</h3><p>اتصل بأهلك وأصدقائك صوتاً وصورة بجودة جميلة وفلاتر لطيفة.</p></div>
-<div class="card"><div class="dot"></div><h3>منشورات وقصص وريلز</h3><p>شارك يومك مع أصدقائك، وريلز عامة يراها الجميع، وترجمة فورية للمنشورات الأجنبية.</p></div>
-<div class="card"><div class="dot"></div><h3>تلفاز وأفلام وألعاب</h3><p>قنوات عربية وأفلام وألعاب مع الأصدقاء، كلها داخل التطبيق.</p></div>
-<div class="card"><div class="dot"></div><h3>ثلاث لغات</h3><p>العربية والإنجليزية والكردية، بتصميم أسود وأبيض وأزرق مريح للعين.</p></div>
-<div class="card"><div class="dot"></div><h3>خصوصيتك بيدك</h3><p>تحكّم بمن يرى منشوراتك ومتابعيك، مع حظر وإبلاغ ودعم فني داخل التطبيق.</p></div>
+<div class="hero">
+<div class="monkey m1">🐒📸</div><div class="flash">✨</div><div class="bubble b1" data-ar="ابتسم!" data-en="Say cheese!">ابتسم!</div>
+<div class="monkey m2">🐵💬</div><div class="bubble b2" data-ar="أهلاً!" data-en="Hello!">أهلاً!</div>
+<div class="monkey m3">🙈</div>
+<img class="logo" src="logo.png" alt="QLink">
+<h1>QLink</h1>
+<p class="sub" data-ar="تطبيق تواصل اجتماعي يجمعك بأهلك وأصدقائك: منشورات وقصص وريلز ورسائل ومكالمات صوت وفيديو." data-en="A social app that brings you together with family and friends: posts, stories, reels, messages, and voice & video calls.">تطبيق تواصل اجتماعي يجمعك بأهلك وأصدقائك: منشورات وقصص وريلز ورسائل ومكالمات صوت وفيديو.</p>
+<a class="btn" href="https://xehsruxweidqbfecnwlr.supabase.co/storage/v1/object/public/downloads/QLink-lite.apk" data-ar="تنزيل التطبيق للأندرويد" data-en="Download for Android">تنزيل التطبيق للأندرويد</a>
+<div class="meta"><span data-ar="الإصدار 1.49.0 · حوالي 49 ميغابايت · مجاني وبلا إعلانات" data-en="Version 1.49.0 · About 49 MB · Free, no ads">الإصدار 1.49.0 · حوالي 49 ميغابايت · مجاني وبلا إعلانات</span><br><span data-ar="المطوّر: مصعب" data-en="Developer: Mosab">المطوّر: مصعب</span></div>
 </div>
 
-<section><h2>طريقة التثبيت</h2><div class="steps">
-<div class="step"><div class="num">1</div><div><b>نزّل التطبيق</b> بالضغط على زر التنزيل وانتظر اكتماله.</div></div>
-<div class="step"><div class="num">2</div><div><b>افتح الملف المنزّل</b> من إشعارات التنزيل أو من ملفات الهاتف.</div></div>
-<div class="step"><div class="num">3</div><div><b>إذا ظهر تحذير أندرويد</b> اختر «التثبيت على أي حال»، أو اسمح بالتثبيت من المتصفح إذا طلب ذلك.</div></div>
-<div class="step"><div class="num">4</div><div><b>افتح QLink</b> وسجّل بحساب Google، ثم أكمل ملفك بصورة وكلمة سر.</div></div>
+<div class="grid">
+<div class="card"><div class="ic">💬</div><h3 data-ar="رسائل خاصة وآمنة" data-en="Private, safe messages">رسائل خاصة وآمنة</h3><p data-ar="تحدث مع أصدقائك بصور وصوتيات وملفات، بخصوصية تامة." data-en="Chat with friends using photos, voice notes and files, in full privacy.">تحدث مع أصدقائك بصور وصوتيات وملفات، بخصوصية تامة.</p></div>
+<div class="card"><div class="ic">📹</div><h3 data-ar="مكالمات صوت وفيديو" data-en="Voice & video calls">مكالمات صوت وفيديو</h3><p data-ar="اتصل بأهلك وأصدقائك صوتاً وصورة بجودة جميلة وفلاتر لطيفة." data-en="Call family and friends in voice and video, with beautiful quality and fun filters.">اتصل بأهلك وأصدقائك صوتاً وصورة بجودة جميلة وفلاتر لطيفة.</p></div>
+<div class="card"><div class="ic">🎬</div><h3 data-ar="منشورات وقصص وريلز" data-en="Posts, stories & reels">منشورات وقصص وريلز</h3><p data-ar="شارك يومك مع أصدقائك، وشاهد ريلز الجميع، مع ترجمة فورية." data-en="Share your day with friends, watch everyone's reels, with instant translation.">شارك يومك مع أصدقائك، وشاهد ريلز الجميع، مع ترجمة فورية.</p></div>
+<div class="card"><div class="ic">📺</div><h3 data-ar="تلفاز وأفلام وألعاب" data-en="TV, movies & games">تلفاز وأفلام وألعاب</h3><p data-ar="قنوات عربية وأفلام وألعاب مع الأصدقاء، كلها داخل التطبيق." data-en="Arabic channels, movies and games with friends, all inside the app.">قنوات عربية وأفلام وألعاب مع الأصدقاء، كلها داخل التطبيق.</p></div>
+<div class="card"><div class="ic">🌍</div><h3 data-ar="ثلاث لغات" data-en="Three languages">ثلاث لغات</h3><p data-ar="العربية والإنجليزية والكردية، بتصميم مريح للعين." data-en="Arabic, English and Kurdish, in an eye-friendly design.">العربية والإنجليزية والكردية، بتصميم مريح للعين.</p></div>
+<div class="card"><div class="ic">🔒</div><h3 data-ar="خصوصيتك بيدك" data-en="Your privacy, your choice">خصوصيتك بيدك</h3><p data-ar="تحكّم بمن يرى منشوراتك ومتابعيك، مع حظر وإبلاغ ودعم فني." data-en="Control who sees your posts and followers, with blocking, reporting and support.">تحكّم بمن يرى منشوراتك ومتابعيك، مع حظر وإبلاغ ودعم فني.</p></div>
+</div>
+
+<section><h2 data-ar="طريقة التثبيت" data-en="How to install">طريقة التثبيت</h2><div class="steps">
+<div class="step"><div class="num">1</div><div data-ar="اضغط زر التنزيل وانتظر اكتماله." data-en="Tap the download button and wait for it to finish.">اضغط زر التنزيل وانتظر اكتماله.</div></div>
+<div class="step"><div class="num">2</div><div data-ar="افتح الملف المنزّل من إشعارات التنزيل أو ملفات الهاتف." data-en="Open the downloaded file from your notifications or files.">افتح الملف المنزّل من إشعارات التنزيل أو ملفات الهاتف.</div></div>
+<div class="step"><div class="num">3</div><div data-ar="إذا ظهر تحذير أندرويد اختر «التثبيت على أي حال»." data-en="If Android shows a warning, choose “Install anyway”.">إذا ظهر تحذير أندرويد اختر «التثبيت على أي حال».</div></div>
+<div class="step"><div class="num">4</div><div data-ar="افتح QLink وسجّل بحساب Google وأكمل ملفك." data-en="Open QLink, sign in with Google and complete your profile.">افتح QLink وسجّل بحساب Google وأكمل ملفك.</div></div>
 </div></section>
 
-<section><div class="note"><b>لماذا يظهر تحذير عند التثبيت؟</b><br>هذا التحذير يظهر لأي تطبيق يُثبّت من خارج متجر Play، وهو إجراء طبيعي من أندرويد ولا يعني أن التطبيق ضار. QLink آمن وبلا إعلانات، ولا يطلب إلا ما يحتاجه ليعمل: الكاميرا والميكروفون للمكالمات والصور، والإشعارات لتصلك الرسائل.</div></section>
+<section><div class="note"><b data-ar="لماذا يظهر تحذير عند التثبيت؟" data-en="Why does a warning appear?">لماذا يظهر تحذير عند التثبيت؟</b><br>
+<span data-ar="هذا التحذير يظهر لأي تطبيق يُثبّت من خارج متجر Play، وهو إجراء طبيعي من أندرويد ولا يعني أن التطبيق ضار. QLink آمن وبلا إعلانات." data-en="This warning appears for any app installed outside the Play Store. It is a normal Android step and does not mean the app is harmful. QLink is safe and has no ads.">هذا التحذير يظهر لأي تطبيق يُثبّت من خارج متجر Play، وهو إجراء طبيعي من أندرويد ولا يعني أن التطبيق ضار. QLink آمن وبلا إعلانات.</span></div></section>
 
-<section><h2>أسئلة شائعة</h2>
-<details><summary>هل التطبيق مجاني فعلاً؟</summary><p>نعم، مجاني بالكامل وبلا إعلانات.</p></details>
-<details><summary>كيف أحصل على التحديثات؟</summary><p>هذا الرابط دائم، وزر التنزيل يعطيك دائماً أحدث نسخة. نزّلها وثبّتها فوق النسخة الحالية دون حذفها، وتبقى حساباتك ومحادثاتك كما هي.</p></details>
-<details><summary>هل يعمل على هاتفي؟</summary><p>يعمل على أندرويد 7 وما فوق.</p></details>
-<details><summary>هل رسائلي خاصة؟</summary><p>نعم، محادثاتك خاصة بينك وبين من تراسله.</p></details>
+<section><h2 data-ar="أسئلة شائعة" data-en="FAQ">أسئلة شائعة</h2>
+<details><summary data-ar="هل التطبيق مجاني فعلاً؟" data-en="Is the app really free?">هل التطبيق مجاني فعلاً؟</summary><p data-ar="نعم، مجاني بالكامل وبلا إعلانات." data-en="Yes, completely free with no ads.">نعم، مجاني بالكامل وبلا إعلانات.</p></details>
+<details><summary data-ar="كيف أحصل على التحديثات؟" data-en="How do I get updates?">كيف أحصل على التحديثات؟</summary><p data-ar="هذا الرابط دائم، وزر التنزيل يعطيك دائماً أحدث نسخة. ثبّتها فوق الحالية دون حذفها." data-en="This link is permanent and always gives you the latest version. Install it over the current one without deleting it.">هذا الرابط دائم، وزر التنزيل يعطيك دائماً أحدث نسخة. ثبّتها فوق الحالية دون حذفها.</p></details>
+<details><summary data-ar="هل يعمل على هاتفي؟" data-en="Will it work on my phone?">هل يعمل على هاتفي؟</summary><p data-ar="يعمل على أندرويد 7 وما فوق." data-en="It works on Android 7 and above.">يعمل على أندرويد 7 وما فوق.</p></details>
+<details><summary data-ar="هل رسائلي خاصة؟" data-en="Are my messages private?">هل رسائلي خاصة؟</summary><p data-ar="نعم، محادثاتك خاصة بينك وبين من تراسله." data-en="Yes, your conversations are private between you and the person you message.">نعم، محادثاتك خاصة بينك وبين من تراسله.</p></details>
 </section>
 
-<footer>طوّره مصعب · QLink<br>الإصدار 1.49.0</footer>
-</div></body></html>
+<footer><span data-ar="طوّره مصعب" data-en="Developed by Mosab">طوّره مصعب</span> · QLink<br><span data-ar="الإصدار 1.49.0" data-en="Version 1.49.0">الإصدار 1.49.0</span></footer>
+</div>
+<script>
+let lang='ar';
+function toggleLang(){lang=lang==='ar'?'en':'ar';
+document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+document.getElementById('langBtn').textContent=lang==='ar'?'English':'العربية';
+document.querySelectorAll('[data-ar]').forEach(e=>e.textContent=e.dataset[lang]);}
+</script></body></html>
