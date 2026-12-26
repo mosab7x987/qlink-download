@@ -26,12 +26,21 @@ details{background:#0a0a0a;border:1px solid #2f3336;border-radius:16px;padding:1
 summary{cursor:pointer;font-weight:700;font-size:17px}details p{color:#a8b3ba;line-height:1.9}
 footer{border-top:1px solid #2f3336;padding:26px 0 40px;color:#71767b;text-align:center;line-height:2}
 @media(max-width:600px){h1{font-size:40px}.hero{padding-top:40px}}
+
+.hero img{animation:float 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.card,.step,details{animation:rise .8s ease both}
+.grid .card:nth-child(2){animation-delay:.08s}.grid .card:nth-child(3){animation-delay:.16s}.grid .card:nth-child(4){animation-delay:.24s}.grid .card:nth-child(5){animation-delay:.32s}.grid .card:nth-child(6){animation-delay:.4s}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+body{background:radial-gradient(900px 500px at 50% -10%,rgba(29,155,240,.22),transparent 60%),#000}
+.btn{box-shadow:0 10px 34px rgba(29,155,240,.35)}
+.card{transition:.25s}.card:hover{transform:translateY(-4px);border-color:#1d9bf0}
 </style></head><body><div class="wrap">
 <header><div class="brand"><img src="logo.png" alt="QLink">QLink</div><a class="btn" style="margin:0;padding:10px 26px;font-size:16px" href="https://xehsruxweidqbfecnwlr.supabase.co/storage/v1/object/public/downloads/QLink-lite.apk">تنزيل</a></header>
 <div class="hero"><img src="logo.png" alt="شعار QLink"><h1>QLink</h1>
 <p class="sub">تطبيق تواصل اجتماعي يجمعك بأهلك وأصدقائك: منشورات وقصص وريلز ورسائل ومكالمات صوت وفيديو.</p>
 <a class="btn" href="https://xehsruxweidqbfecnwlr.supabase.co/storage/v1/object/public/downloads/QLink-lite.apk">تنزيل التطبيق للأندرويد</a>
-<div class="meta">الإصدار 1.49.0 · حوالي 49 ميغابايت · مجاني وبلا إعلانات</div></div>
+<div class="meta">الإصدار 1.49.0 · حوالي 49 ميغابايت · مجاني وبلا إعلانات<br>المطوّر: مصعب</div></div>
 
 <div class="grid">
 <div class="card"><div class="dot"></div><h3>رسائل خاصة وآمنة</h3><p>تحدث مع أصدقائك بصور وصوتيات وملفات، بخصوصية تامة.</p></div>
@@ -58,5 +67,5 @@ footer{border-top:1px solid #2f3336;padding:26px 0 40px;color:#71767b;text-align
 <details><summary>هل رسائلي خاصة؟</summary><p>نعم، محادثاتك خاصة بينك وبين من تراسله.</p></details>
 </section>
 
-<footer>QLink · صُنع بحب لدائرة صغيرة<br>الإصدار 1.49.0</footer>
+<footer>طوّره مصعب · QLink<br>الإصدار 1.49.0</footer>
 </div></body></html>
