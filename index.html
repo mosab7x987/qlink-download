@@ -10,22 +10,23 @@ background:radial-gradient(1000px 600px at 85% -10%,rgba(29,155,240,.35),transpa
 header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
 .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:22px}.brand img{width:46px;height:46px;border-radius:13px}
 .lang{background:#111;border:1px solid #2f3336;color:#fff;border-radius:999px;padding:9px 20px;font-weight:700;cursor:pointer}
-.hero{text-align:center;padding:56px 0 36px;position:relative}
-.logo{width:clamp(118px,38vw,160px);height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:38px;box-shadow:0 24px 70px rgba(29,155,240,.4);animation:float 4s ease-in-out infinite}
+.hero{text-align:center;padding:34px 0 36px;position:relative}
+.stage{position:relative;width:min(560px,100%);aspect-ratio:1.45;margin:0 auto}
+.stage .logo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.logo{width:38%;max-width:190px;height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:24%;box-shadow:0 24px 70px rgba(29,155,240,.4)}
 @keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-14px) rotate(1deg)}}
 h1{font-size:clamp(40px,11vw,56px);margin:20px 0 8px}.sub{color:#b7c3cb;font-size:19px;line-height:1.9;max-width:660px;margin:auto}
 .btn{display:inline-block;background:linear-gradient(135deg,#1d9bf0,#0f7fd6);color:#fff;text-decoration:none;font-size:21px;font-weight:800;padding:17px 54px;border-radius:999px;margin:28px 0 10px;box-shadow:0 12px 36px rgba(29,155,240,.45);transition:.2s}
 .btn:hover{transform:translateY(-3px) scale(1.02)}
 .meta{color:#8b98a5;line-height:1.9}
 .monkey{position:absolute;line-height:0;filter:drop-shadow(0 10px 18px rgba(0,0,0,.5));z-index:3}
-.m1{top:6px;inset-inline-start:4%;animation:bob 3s ease-in-out infinite}
-.m2{top:120px;inset-inline-end:3%;animation:bob 3.6s ease-in-out infinite reverse}
-.m3{bottom:-6px;inset-inline-start:10%;font-size:48px;animation:bob 4.2s ease-in-out infinite}
-.monkey svg{forced-color-adjust:none;display:block;width:clamp(58px,17vw,92px);height:auto;aspect-ratio:1/1}
-.m3 svg{width:clamp(48px,13vw,72px)}
+.m1{top:2%;inset-inline-start:2%;width:19%;animation:bob 3s ease-in-out infinite}
+.m2{top:34%;inset-inline-end:1%;width:19%;animation:bob 3.6s ease-in-out infinite reverse}
+.m3{bottom:0;inset-inline-start:6%;width:15%;animation:bob 4.2s ease-in-out infinite}
+.monkey svg{forced-color-adjust:none;display:block;width:100%;height:auto;aspect-ratio:1/1}
 @keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-16px) rotate(4deg)}}
-.bubble{position:absolute;background:#1d9bf0;color:#fff;border-radius:16px;padding:6px 14px;font-size:15px;font-weight:700;opacity:1;forced-color-adjust:none;white-space:nowrap;z-index:4}
-.b1{top:118px;inset-inline-start:2%}.b2{top:238px;inset-inline-end:2%;background:#fff;color:#000}
+.bubble{position:absolute;background:#1d9bf0;color:#fff;border-radius:999px;padding:.45em .95em;font-size:clamp(11px,3.4vw,15px);font-weight:700;opacity:1;forced-color-adjust:none;white-space:nowrap;z-index:4}
+.b1{top:56%;inset-inline-start:0}.b2{bottom:2%;inset-inline-end:0;background:#fff;color:#000}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:46px 0}
 .card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:26px;backdrop-filter:blur(8px);transition:.25s;animation:rise .8s ease both}
 .card:hover{transform:translateY(-5px);border-color:#1d9bf0}
@@ -40,19 +41,35 @@ details{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);b
 summary{cursor:pointer;font-weight:700;font-size:17px}details p{color:#a8b3ba;line-height:1.9}
 footer{border-top:1px solid rgba(255,255,255,.1);padding:28px 0 44px;color:#8b98a5;text-align:center;line-height:2}
 .stars{position:fixed;inset:0;z-index:1;pointer-events:none;background-image:radial-gradient(2px 2px at 20% 30%,#fff8,transparent),radial-gradient(1.5px 1.5px at 70% 15%,#fff7,transparent),radial-gradient(2px 2px at 85% 55%,#fff6,transparent),radial-gradient(1.5px 1.5px at 35% 75%,#fff6,transparent),radial-gradient(2px 2px at 55% 45%,#fff5,transparent)}
-@media(max-width:640px){.m3{display:none}.bubble{font-size:13px}.btn{padding:16px 30px;font-size:19px;max-width:100%}.hero{padding:44px 0 30px}}
-@media(max-width:380px){.bubble{font-size:12px;padding:5px 10px}.b1{inset-inline-start:0}.b2{inset-inline-end:0}.m1{inset-inline-start:0}.m2{inset-inline-end:0}}
+@media(max-width:640px){.btn{padding:16px 30px;font-size:19px;max-width:100%}}
+
+
+.btnwrap{position:relative;display:inline-block;margin-top:52px;max-width:100%}
+.btnwrap .btn{margin-top:0}
+.walker{position:absolute;bottom:calc(100% - 4px);left:2%;width:46px;line-height:0;pointer-events:none;z-index:5;animation:walkX 7s ease-in-out infinite alternate;forced-color-adjust:none}
+.walker .jump{display:block;animation:jumpY 1.75s ease-in-out infinite}
+.walker svg{forced-color-adjust:none;display:block;width:100%;height:auto;overflow:visible}
+.walker .legL{transform-origin:42px 92px;animation:swing .45s ease-in-out infinite alternate}
+.walker .legR{transform-origin:58px 92px;animation:swing .45s ease-in-out infinite alternate-reverse}
+.walker .armL{transform-origin:34px 62px;animation:swing .45s ease-in-out infinite alternate-reverse}
+.walker .armR{transform-origin:66px 62px;animation:swing .45s ease-in-out infinite alternate}
+@keyframes walkX{0%{left:2%;transform:scaleX(1)}46%{transform:scaleX(1)}50%{left:calc(98% - 46px);transform:scaleX(-1)}96%{transform:scaleX(-1)}100%{left:2%;transform:scaleX(1)}}
+@keyframes jumpY{0%,55%,100%{transform:translateY(0) rotate(0)}70%{transform:translateY(-30px) rotate(-6deg)}82%{transform:translateY(-34px) rotate(4deg)}}
+@keyframes swing{from{transform:rotate(-22deg)}to{transform:rotate(22deg)}}
+@media(prefers-reduced-motion:reduce){.walker,.walker .jump,.walker .legL,.walker .legR,.walker .armL,.walker .armR,.monkey,.logo{animation:none!important}}
 </style></head><body><div class="stars"></div><div class="wrap">
 <header><div class="brand"><img src="logo.png" alt="QLink">QLink</div><button class="lang" onclick="toggleLang()" id="langBtn">العربية</button></header>
 
 <div class="hero">
+<div class="stage">
 <div class="monkey m1"><svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid meet"><circle cx="22" cy="48" r="16" fill="#8a5a3b"/><circle cx="98" cy="48" r="16" fill="#8a5a3b"/><circle cx="22" cy="48" r="8" fill="#e8c39e"/><circle cx="98" cy="48" r="8" fill="#e8c39e"/><circle cx="60" cy="58" r="42" fill="#a06a42"/><ellipse cx="60" cy="70" rx="30" ry="26" fill="#f0d2ae"/><circle cx="46" cy="54" r="5" fill="#222"/><circle cx="74" cy="54" r="5" fill="#222"/><ellipse cx="60" cy="74" rx="10" ry="6" fill="#d9a878"/><path d="M48 86 Q60 95 72 86" stroke="#7a4a28" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="78" y="82" width="36" height="26" rx="6" fill="#1d9bf0"/><circle cx="96" cy="95" r="8" fill="#fff"/><circle cx="96" cy="95" r="4" fill="#0b3d5c"/></svg></div><div class="bubble b1" data-ar="ابتسم!" data-en="Say cheese!">ابتسم!</div>
 <div class="monkey m2"><svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid meet"><circle cx="22" cy="48" r="16" fill="#8a5a3b"/><circle cx="98" cy="48" r="16" fill="#8a5a3b"/><circle cx="22" cy="48" r="8" fill="#e8c39e"/><circle cx="98" cy="48" r="8" fill="#e8c39e"/><circle cx="60" cy="58" r="42" fill="#a06a42"/><ellipse cx="60" cy="70" rx="30" ry="26" fill="#f0d2ae"/><circle cx="46" cy="54" r="5" fill="#222"/><circle cx="74" cy="54" r="5" fill="#222"/><ellipse cx="60" cy="74" rx="10" ry="6" fill="#d9a878"/><path d="M48 86 Q60 95 72 86" stroke="#7a4a28" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="84" y="76" width="22" height="38" rx="5" fill="#111" stroke="#1d9bf0" stroke-width="3"/><circle cx="95" cy="108" r="2.5" fill="#1d9bf0"/></svg></div><div class="bubble b2" data-ar="أهلاً!" data-en="Hello!">أهلاً!</div>
 <div class="monkey m3"><svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid meet"><circle cx="22" cy="48" r="16" fill="#8a5a3b"/><circle cx="98" cy="48" r="16" fill="#8a5a3b"/><circle cx="22" cy="48" r="8" fill="#e8c39e"/><circle cx="98" cy="48" r="8" fill="#e8c39e"/><circle cx="60" cy="58" r="42" fill="#a06a42"/><ellipse cx="60" cy="70" rx="30" ry="26" fill="#f0d2ae"/><circle cx="46" cy="54" r="5" fill="#222"/><circle cx="74" cy="54" r="5" fill="#222"/><ellipse cx="60" cy="74" rx="10" ry="6" fill="#d9a878"/><path d="M48 86 Q60 95 72 86" stroke="#7a4a28" stroke-width="4" fill="none" stroke-linecap="round"/></svg></div>
 <img class="logo" src="logo.png" alt="QLink">
+</div>
 <h1>QLink</h1>
 <p class="sub" data-ar="تطبيق تواصل اجتماعي يجمعك بأهلك وأصدقائك: منشورات وقصص وريلز ورسائل ومكالمات صوت وفيديو." data-en="A social app that brings you together with family and friends: posts, stories, reels, messages, and voice & video calls.">تطبيق تواصل اجتماعي يجمعك بأهلك وأصدقائك: منشورات وقصص وريلز ورسائل ومكالمات صوت وفيديو.</p>
-<a class="btn" href="https://xehsruxweidqbfecnwlr.supabase.co/storage/v1/object/public/downloads/QLink-lite.apk" data-ar="تنزيل التطبيق للأندرويد" data-en="Download for Android">تنزيل التطبيق للأندرويد</a>
+<span class="btnwrap"><span class="walker" aria-hidden="true"><span class="jump"><svg viewBox="0 0 100 118" preserveAspectRatio="xMidYMid meet"><path d="M70 84 Q96 78 92 54" stroke="#8a5a3b" stroke-width="7" fill="none" stroke-linecap="round"/><g class="legL"><rect x="37" y="90" width="10" height="24" rx="5" fill="#8a5a3b"/><ellipse cx="44" cy="115" rx="9" ry="4" fill="#6f452b"/></g><g class="legR"><rect x="53" y="90" width="10" height="24" rx="5" fill="#8a5a3b"/><ellipse cx="60" cy="115" rx="9" ry="4" fill="#6f452b"/></g><ellipse cx="50" cy="74" rx="21" ry="24" fill="#a06a42"/><ellipse cx="50" cy="78" rx="13" ry="16" fill="#f0d2ae"/><g class="armL"><rect x="24" y="58" width="10" height="28" rx="5" fill="#8a5a3b" transform="rotate(18 29 62)"/></g><g class="armR"><rect x="66" y="58" width="10" height="28" rx="5" fill="#8a5a3b" transform="rotate(-18 71 62)"/></g><circle cx="24" cy="30" r="11" fill="#8a5a3b"/><circle cx="76" cy="30" r="11" fill="#8a5a3b"/><circle cx="24" cy="30" r="5" fill="#e8c39e"/><circle cx="76" cy="30" r="5" fill="#e8c39e"/><circle cx="50" cy="36" r="27" fill="#a06a42"/><ellipse cx="50" cy="44" rx="19" ry="16" fill="#f0d2ae"/><circle cx="41" cy="34" r="3.4" fill="#222"/><circle cx="59" cy="34" r="3.4" fill="#222"/><ellipse cx="50" cy="46" rx="6" ry="4" fill="#d9a878"/><path d="M42 53 Q50 59 58 53" stroke="#7a4a28" stroke-width="3" fill="none" stroke-linecap="round"/></svg></span></span><a class="btn" href="https://xehsruxweidqbfecnwlr.supabase.co/storage/v1/object/public/downloads/QLink-lite.apk" data-ar="تنزيل التطبيق للأندرويد" data-en="Download for Android">تنزيل التطبيق للأندرويد</a></span>
 <div class="meta"><span data-ar="الإصدار 1.60.0 · حوالي 49 ميغابايت · مجاني وبلا إعلانات" data-en="Version 1.60.0 · About 49 MB · Free, no ads">الإصدار 1.60.0 · حوالي 49 ميغابايت · مجاني وبلا إعلانات</span><br><span data-ar="المطوّر: مصعب" data-en="Developer: Mosab">المطوّر: مصعب</span></div>
 </div>
 
