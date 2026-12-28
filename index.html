@@ -1,23 +1,29 @@
-<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="only dark"><meta name="theme-color" content="#000000">
 <title>QLink — تنزيل التطبيق</title><link rel="icon" href="logo.png">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:#e7e9ea;overflow-x:hidden;
+:root{color-scheme:only dark}
+*{box-sizing:border-box}
+html{background:#000}
+body{forced-color-adjust:none;-webkit-text-size-adjust:100%;text-size-adjust:100%;margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:#e7e9ea;overflow-x:hidden;
 background:radial-gradient(1000px 600px at 85% -10%,rgba(29,155,240,.35),transparent 60%),radial-gradient(800px 500px at 0% 30%,rgba(120,86,255,.18),transparent 60%),linear-gradient(180deg,#02070d,#000 55%)}
 .wrap{max-width:1020px;margin:auto;padding:0 20px;position:relative;z-index:2}
 header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
 .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:22px}.brand img{width:46px;height:46px;border-radius:13px}
 .lang{background:#111;border:1px solid #2f3336;color:#fff;border-radius:999px;padding:9px 20px;font-weight:700;cursor:pointer}
 .hero{text-align:center;padding:56px 0 36px;position:relative}
-.logo{width:160px;height:160px;border-radius:38px;box-shadow:0 24px 70px rgba(29,155,240,.4);animation:float 4s ease-in-out infinite}
+.logo{width:clamp(118px,38vw,160px);height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:38px;box-shadow:0 24px 70px rgba(29,155,240,.4);animation:float 4s ease-in-out infinite}
 @keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-14px) rotate(1deg)}}
-h1{font-size:56px;margin:20px 0 8px}.sub{color:#b7c3cb;font-size:19px;line-height:1.9;max-width:660px;margin:auto}
+h1{font-size:clamp(40px,11vw,56px);margin:20px 0 8px}.sub{color:#b7c3cb;font-size:19px;line-height:1.9;max-width:660px;margin:auto}
 .btn{display:inline-block;background:linear-gradient(135deg,#1d9bf0,#0f7fd6);color:#fff;text-decoration:none;font-size:21px;font-weight:800;padding:17px 54px;border-radius:999px;margin:28px 0 10px;box-shadow:0 12px 36px rgba(29,155,240,.45);transition:.2s}
 .btn:hover{transform:translateY(-3px) scale(1.02)}
 .meta{color:#8b98a5;line-height:1.9}
-.monkey{position:absolute;font-size:64px;filter:drop-shadow(0 10px 18px rgba(0,0,0,.5));z-index:3}
+.monkey{position:absolute;line-height:0;filter:drop-shadow(0 10px 18px rgba(0,0,0,.5));z-index:3}
 .m1{top:6px;inset-inline-start:4%;animation:bob 3s ease-in-out infinite}
 .m2{top:120px;inset-inline-end:3%;animation:bob 3.6s ease-in-out infinite reverse}
 .m3{bottom:-6px;inset-inline-start:10%;font-size:48px;animation:bob 4.2s ease-in-out infinite}
+.monkey svg{display:block;width:clamp(58px,17vw,92px);height:auto;aspect-ratio:1/1}
+.m3 svg{width:clamp(48px,13vw,72px)}
+.flash svg{display:block;width:34px;height:auto;aspect-ratio:1/1}
 @keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-16px) rotate(4deg)}}
 .bubble{position:absolute;background:#1d9bf0;color:#fff;border-radius:16px;padding:6px 14px;font-size:15px;font-weight:700;animation:pop 3s ease-in-out infinite}
 .b1{top:118px;inset-inline-start:2%}.b2{top:238px;inset-inline-end:2%;animation-delay:1.2s;background:#fff;color:#000}
@@ -38,19 +44,20 @@ details{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);b
 summary{cursor:pointer;font-weight:700;font-size:17px}details p{color:#a8b3ba;line-height:1.9}
 footer{border-top:1px solid rgba(255,255,255,.1);padding:28px 0 44px;color:#8b98a5;text-align:center;line-height:2}
 .stars{position:fixed;inset:0;z-index:1;pointer-events:none;background-image:radial-gradient(2px 2px at 20% 30%,#fff8,transparent),radial-gradient(1.5px 1.5px at 70% 15%,#fff7,transparent),radial-gradient(2px 2px at 85% 55%,#fff6,transparent),radial-gradient(1.5px 1.5px at 35% 75%,#fff6,transparent),radial-gradient(2px 2px at 55% 45%,#fff5,transparent)}
-@media(max-width:640px){h1{font-size:42px}.monkey{font-size:46px}.m3{display:none}.bubble{font-size:13px}}
+@media(max-width:640px){.m3{display:none}.bubble{font-size:13px}.btn{padding:16px 30px;font-size:19px;max-width:100%}.hero{padding:44px 0 30px}}
+@media(max-width:380px){.bubble{display:none}.m1{inset-inline-start:0}.m2{inset-inline-end:0}}
 </style></head><body><div class="stars"></div><div class="wrap">
 <header><div class="brand"><img src="logo.png" alt="QLink">QLink</div><button class="lang" onclick="toggleLang()" id="langBtn">العربية</button></header>
 
 <div class="hero">
-<div class="monkey m1"><svg viewBox="0 0 120 120" width="92" height="92"><circle cx="22" cy="48" r="16" fill="#8a5a3b"/><circle cx="98" cy="48" r="16" fill="#8a5a3b"/><circle cx="22" cy="48" r="8" fill="#e8c39e"/><circle cx="98" cy="48" r="8" fill="#e8c39e"/><circle cx="60" cy="58" r="42" fill="#a06a42"/><ellipse cx="60" cy="70" rx="30" ry="26" fill="#f0d2ae"/><circle cx="46" cy="54" r="5" fill="#222"/><circle cx="74" cy="54" r="5" fill="#222"/><ellipse cx="60" cy="74" rx="10" ry="6" fill="#d9a878"/><path d="M48 86 Q60 95 72 86" stroke="#7a4a28" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="78" y="82" width="36" height="26" rx="6" fill="#1d9bf0"/><circle cx="96" cy="95" r="8" fill="#fff"/><circle cx="96" cy="95" r="4" fill="#0b3d5c"/></svg></div><div class="flash"><svg viewBox="0 0 40 40" width="34" height="34"><path d="M20 2 L24 16 L38 20 L24 24 L20 38 L16 24 L2 20 L16 16 Z" fill="#ffe27a"/></svg></div><div class="bubble b1" data-ar="ابتسم!" data-en="Say cheese!">ابتسم!</div>
-<div class="monkey m2"><svg viewBox="0 0 120 120" width="92" height="92"><circle cx="22" cy="48" r="16" fill="#8a5a3b"/><circle cx="98" cy="48" r="16" fill="#8a5a3b"/><circle cx="22" cy="48" r="8" fill="#e8c39e"/><circle cx="98" cy="48" r="8" fill="#e8c39e"/><circle cx="60" cy="58" r="42" fill="#a06a42"/><ellipse cx="60" cy="70" rx="30" ry="26" fill="#f0d2ae"/><circle cx="46" cy="54" r="5" fill="#222"/><circle cx="74" cy="54" r="5" fill="#222"/><ellipse cx="60" cy="74" rx="10" ry="6" fill="#d9a878"/><path d="M48 86 Q60 95 72 86" stroke="#7a4a28" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="84" y="76" width="22" height="38" rx="5" fill="#111" stroke="#1d9bf0" stroke-width="3"/><circle cx="95" cy="108" r="2.5" fill="#1d9bf0"/></svg></div><div class="bubble b2" data-ar="أهلاً!" data-en="Hello!">أهلاً!</div>
-<div class="monkey m3"><svg viewBox="0 0 120 120" width="92" height="92"><circle cx="22" cy="48" r="16" fill="#8a5a3b"/><circle cx="98" cy="48" r="16" fill="#8a5a3b"/><circle cx="22" cy="48" r="8" fill="#e8c39e"/><circle cx="98" cy="48" r="8" fill="#e8c39e"/><circle cx="60" cy="58" r="42" fill="#a06a42"/><ellipse cx="60" cy="70" rx="30" ry="26" fill="#f0d2ae"/><circle cx="46" cy="54" r="5" fill="#222"/><circle cx="74" cy="54" r="5" fill="#222"/><ellipse cx="60" cy="74" rx="10" ry="6" fill="#d9a878"/><path d="M48 86 Q60 95 72 86" stroke="#7a4a28" stroke-width="4" fill="none" stroke-linecap="round"/></svg></div>
+<div class="monkey m1"><svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid meet"><circle cx="22" cy="48" r="16" fill="#8a5a3b"/><circle cx="98" cy="48" r="16" fill="#8a5a3b"/><circle cx="22" cy="48" r="8" fill="#e8c39e"/><circle cx="98" cy="48" r="8" fill="#e8c39e"/><circle cx="60" cy="58" r="42" fill="#a06a42"/><ellipse cx="60" cy="70" rx="30" ry="26" fill="#f0d2ae"/><circle cx="46" cy="54" r="5" fill="#222"/><circle cx="74" cy="54" r="5" fill="#222"/><ellipse cx="60" cy="74" rx="10" ry="6" fill="#d9a878"/><path d="M48 86 Q60 95 72 86" stroke="#7a4a28" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="78" y="82" width="36" height="26" rx="6" fill="#1d9bf0"/><circle cx="96" cy="95" r="8" fill="#fff"/><circle cx="96" cy="95" r="4" fill="#0b3d5c"/></svg></div><div class="flash"><svg viewBox="0 0 40 40" preserveAspectRatio="xMidYMid meet"><path d="M20 2 L24 16 L38 20 L24 24 L20 38 L16 24 L2 20 L16 16 Z" fill="#ffe27a"/></svg></div><div class="bubble b1" data-ar="ابتسم!" data-en="Say cheese!">ابتسم!</div>
+<div class="monkey m2"><svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid meet"><circle cx="22" cy="48" r="16" fill="#8a5a3b"/><circle cx="98" cy="48" r="16" fill="#8a5a3b"/><circle cx="22" cy="48" r="8" fill="#e8c39e"/><circle cx="98" cy="48" r="8" fill="#e8c39e"/><circle cx="60" cy="58" r="42" fill="#a06a42"/><ellipse cx="60" cy="70" rx="30" ry="26" fill="#f0d2ae"/><circle cx="46" cy="54" r="5" fill="#222"/><circle cx="74" cy="54" r="5" fill="#222"/><ellipse cx="60" cy="74" rx="10" ry="6" fill="#d9a878"/><path d="M48 86 Q60 95 72 86" stroke="#7a4a28" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="84" y="76" width="22" height="38" rx="5" fill="#111" stroke="#1d9bf0" stroke-width="3"/><circle cx="95" cy="108" r="2.5" fill="#1d9bf0"/></svg></div><div class="bubble b2" data-ar="أهلاً!" data-en="Hello!">أهلاً!</div>
+<div class="monkey m3"><svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid meet"><circle cx="22" cy="48" r="16" fill="#8a5a3b"/><circle cx="98" cy="48" r="16" fill="#8a5a3b"/><circle cx="22" cy="48" r="8" fill="#e8c39e"/><circle cx="98" cy="48" r="8" fill="#e8c39e"/><circle cx="60" cy="58" r="42" fill="#a06a42"/><ellipse cx="60" cy="70" rx="30" ry="26" fill="#f0d2ae"/><circle cx="46" cy="54" r="5" fill="#222"/><circle cx="74" cy="54" r="5" fill="#222"/><ellipse cx="60" cy="74" rx="10" ry="6" fill="#d9a878"/><path d="M48 86 Q60 95 72 86" stroke="#7a4a28" stroke-width="4" fill="none" stroke-linecap="round"/></svg></div>
 <img class="logo" src="logo.png" alt="QLink">
 <h1>QLink</h1>
 <p class="sub" data-ar="تطبيق تواصل اجتماعي يجمعك بأهلك وأصدقائك: منشورات وقصص وريلز ورسائل ومكالمات صوت وفيديو." data-en="A social app that brings you together with family and friends: posts, stories, reels, messages, and voice & video calls.">تطبيق تواصل اجتماعي يجمعك بأهلك وأصدقائك: منشورات وقصص وريلز ورسائل ومكالمات صوت وفيديو.</p>
 <a class="btn" href="https://xehsruxweidqbfecnwlr.supabase.co/storage/v1/object/public/downloads/QLink-lite.apk" data-ar="تنزيل التطبيق للأندرويد" data-en="Download for Android">تنزيل التطبيق للأندرويد</a>
-<div class="meta"><span data-ar="الإصدار 1.59.0 · حوالي 49 ميغابايت · مجاني وبلا إعلانات" data-en="Version 1.59.0 · About 49 MB · Free, no ads">الإصدار 1.59.0 · حوالي 49 ميغابايت · مجاني وبلا إعلانات</span><br><span data-ar="المطوّر: مصعب" data-en="Developer: Mosab">المطوّر: مصعب</span></div>
+<div class="meta"><span data-ar="الإصدار 1.60.0 · حوالي 49 ميغابايت · مجاني وبلا إعلانات" data-en="Version 1.60.0 · About 49 MB · Free, no ads">الإصدار 1.60.0 · حوالي 49 ميغابايت · مجاني وبلا إعلانات</span><br><span data-ar="المطوّر: مصعب" data-en="Developer: Mosab">المطوّر: مصعب</span></div>
 </div>
 
 <div class="grid">
@@ -79,7 +86,7 @@ footer{border-top:1px solid rgba(255,255,255,.1);padding:28px 0 44px;color:#8b98
 <details><summary data-ar="هل رسائلي خاصة؟" data-en="Are my messages private?">هل رسائلي خاصة؟</summary><p data-ar="نعم، محادثاتك خاصة بينك وبين من تراسله." data-en="Yes, your conversations are private between you and the person you message.">نعم، محادثاتك خاصة بينك وبين من تراسله.</p></details>
 </section>
 
-<footer><span data-ar="طوّره مصعب" data-en="Developed by Mosab">طوّره مصعب</span> · QLink<br><span data-ar="الإصدار 1.59.0" data-en="Version 1.59.0">الإصدار 1.59.0</span></footer>
+<footer><span data-ar="طوّره مصعب" data-en="Developed by Mosab">طوّره مصعب</span> · QLink<br><span data-ar="الإصدار 1.60.0" data-en="Version 1.60.0">الإصدار 1.60.0</span></footer>
 </div>
 <script>
 let lang='en';applyLang();
